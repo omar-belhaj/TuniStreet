@@ -24,7 +24,7 @@ Leaders of the national movement dominate: Habib Bourguiba, Farhat Hached, Taïe
 ![Most represented personalities](images/top_personalities.png)
 
 ### Most represented historical dates
-The most celebrated dates mark independence and the struggle for it: **20 March 1956** (independence), **2 March 1934** (Neo-Destour congress in Ksar Hellal) and **9 April 1938** (Martyrs' Day). The revolution of **14 January 2011** is also among the top dates.
+Four dates clearly dominate, with 28 to 32 occurrences each: **20 March 1956** (independence), **2 March 1934** (Neo-Destour congress in Ksar Hellal), **14 January 2011** (revolution) and **9 April 1938** (Martyrs' Day).
 
 ![Most represented historical dates](images/top_dates.png)
 
@@ -32,8 +32,8 @@ The most celebrated dates mark independence and the struggle for it: **20 March 
 
 | # | Notebook | What it does |
 |---|----------|--------------|
-| 1 | `1-data_extraction.ipynb` | Queries the Overpass API for every named `highway` way in Tunisia (28,979 segments) and checks how complete the names are. 80.5% of segments have the generic, Arabic and French names. |
-| 2 | `2-data_cleaning.ipynb` | Fills in missing Arabic or French names, normalizes Arabic spelling variants (hamza, ة, ابن/بن, honorific titles, years), keeps only streets and avenues, and groups segments by normalized name, then by French name. Result: 6,471 street names and 538 avenue names. |
+| 1 | `1-data_extraction.ipynb` | Queries the Overpass API for every named `highway` way in Tunisia (29,085 segments) and checks how complete the names are. 80.8% of segments have the generic, Arabic and French names. |
+| 2 | `2-data_cleaning.ipynb` | Fills in missing Arabic or French names, normalizes Arabic spelling variants (hamza, ة, ابن/بن, honorific titles, years), keeps only streets and avenues, and groups segments by normalized name, then by French name. Result: 6,438 street names and 538 avenue names. |
 | 3 | `3-data_processing.ipynb` | Counts the distinct occurrences of each name (segments more than 3 km apart count as different roads), then extracts personalities and historical dates from the names. |
 | 4 | `4-data_visualization.ipynb` | Plots the top streets, avenues, personalities and dates. |
 
@@ -53,7 +53,7 @@ TuniStreet/
 pip install pandas requests openpyxl seaborn matplotlib jupyter
 ```
 
-Run the notebooks in order (1 → 4). Notebook 1 downloads fresh data from OpenStreetMap, so your counts may differ slightly from the ones shown here.
+Run the notebooks in order (1 → 4). Notebook 1 downloads fresh data from OpenStreetMap, so your counts may differ slightly from the ones shown here (data extracted on 25 December 2026).
 
 ## Limitations (v1)
 
